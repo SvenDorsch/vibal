@@ -21,7 +21,7 @@ There is no AI model, and it needs no gyro data.
 
 **The model.** Each frame has a smooth correction $D$. The correction of a point $(x, y)$ is:
 
-$$D(x, y) = \sum_k B_k(y)\,(a_k + b_k s + c_k s^2)$$
+$$D(x, y) = \sum_k B_k(y) (a_k + b_k s + c_k s^2)$$
 
 $B_k$ are 20 smooth curves (cubic B-splines) along the height of the frame. $s$ is the horizontal position, from -1 to 1. The value $a$ moves a row, $b$ stretches it, and $c$ bends it.
 
