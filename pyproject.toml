@@ -1,0 +1,16 @@
+[project]
+name = "vibal"
+version = "0.1.0"
+description = "Virtual gimbal for drone footage: removes jitter and rolling-shutter wobble."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "imageio-ffmpeg>=0.7.0",
+    "numpy>=2.5.4",
+    "opencv-python-headless>=5.0.0.93",
+    "scipy>=1.18.1",
+]
+
+[tool.uv]
+package = false

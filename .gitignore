@@ -1,0 +1,16 @@
+# Footage and output
+data/
+outputs/
+*.mp4
+*.MP4
+*.mov
+
+# Python
+.venv/
+__pycache__/
+
+# Local only
+.agents/
+.worktrees/
+AGENTS.md
+CLAUDE.md
